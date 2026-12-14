@@ -153,6 +153,10 @@ Diseño del circuito receptor (panel fotovoltaico, filtro pasa-bajos, detector d
 
 *[Descargar archivo fuente de KiCad (.kicad_sch)](hardware/kicad_source/lifi-fsk-demod.kicad_sch)*
 
+## Video Demonstración
+
+https://www.youtube.com/watch?v=vPeGyEbOtBY
+
 ## Estructura del repositorio
 
 ```text
