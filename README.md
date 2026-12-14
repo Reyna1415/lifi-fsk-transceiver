@@ -102,6 +102,7 @@ To synchronize data transmission and reception, a specific frame was designed:
 The following equations were used for the design of the analog circuits:
 
 ### 1. Frequency Generator (555 Timer in Astable Configuration)
+
 To generate the 1 kHz and 10 kHz frequencies, the 555 oscillator formula was used:
 
 $$
@@ -114,11 +115,13 @@ Where:
 - \(R_1, R_2\) = resistor values
 
 *Substituting to obtain 10 kHz:*
+
 $$
 f = \frac{1}{0.693 \cdot 0.1\mu F \cdot (1k\Omega + 2(220\Omega))} \approx 10.02 \text{ kHz}
 $$
 
 *Substituting to obtain 1 kHz:*
+
 $$
 f = \frac{1}{0.693 \cdot 0.1\mu F \cdot (1k\Omega + \frac{2(220\Omega)}{2})} \approx 1.002 \text{ kHz}
 $$
