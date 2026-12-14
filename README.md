@@ -156,6 +156,10 @@ Design of the receiver circuit (photovoltaic panel, low-pass filter, envelope de
 
 *[Download KiCad source file (.kicad_sch)](hardware/kicad_source/lifi-fsk-demod.kicad_sch)*
 
+## Video Demonstration
+
+https://www.youtube.com/watch?v=vPeGyEbOtBY
+
 ## Repository Structure
 
 ```text
